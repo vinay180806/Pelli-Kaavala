@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pelli Kaavala - Premium Telugu Matrimony</title>
+  <meta name="description" content="Pelli Kaavala is a premium matrimony site helping Telugu brides and grooms find their perfect life partner. Safe, verified, and trusted.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="#home" class="logo" id="logo-home">
+        <span class="logo-icon">✦</span>Pelli<span>Kaavala</span>
+      </a>
+      
+      <!-- Mobile menu toggle using checkbox -->
+      <input type="checkbox" id="nav-toggle" class="menu-toggle">
+      <label for="nav-toggle" class="menu-icon" id="lbl-menu-toggle"></label>
+      
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link" id="lnk-home">Home</a>
+        <a href="#matches" class="nav-link" id="lnk-matches">Featured Matches</a>
+        <a href="#stories" class="nav-link" id="lnk-stories">Success Stories</a>
+        <a href="#pricing" class="nav-link" id="lnk-pricing">Premium Plans</a>
+        <a href="#register" class="btn btn-primary btn-sm" id="lnk-register">Register Free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Find Your Soulmate <span>Where Hearts Align</span></h1>
+          <p>Pelli Kaavala is the most trusted Telugu matchmaking service. Discover verified profiles in your community and take the first step towards a happy marriage.</p>
+          
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3 id="stat-verified">100%</h3>
+              <p>Verified Profiles</p>
+            </div>
+            <div class="stat-item">
+              <h3 id="stat-matches">12,500+</h3>
+              <p>Happy Couples</p>
+            </div>
+            <div class="stat-item">
+              <h3 id="stat-support">24/7</h3>
+              <p>Support</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Search Card -->
+        <div class="search-card">
+          <h3>Begin Your Journey</h3>
+          <form action="#matches" method="GET" id="search-form">
+            <div class="form-group">
+              <label for="search-gender">I am looking for a</label>
+              <select id="search-gender" class="form-control">
+                <option value="female">Bride (Female)</option>
+                <option value="male">Groom (Male)</option>
+              </select>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="search-age-min">Age Min</label>
+                <select id="search-age-min" class="form-control">
+                  <option value="21" selected>21</option>
+                  <option value="25">25</option>
+                  <option value="28">28</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="search-age-max">Age Max</label>
+                <select id="search-age-max" class="form-control">
+                  <option value="28">28</option>
+                  <option value="30" selected>30</option>
+                  <option value="35">35</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="search-community">Community / Sect</label>
+              <select id="search-community" class="form-control">
+                <option value="all">All Communities</option>
+                <option value="reddy">Reddy</option>
+                <option value="kamma">Kamma</option>
+                <option value="kapu">Kapu</option>
+                <option value="brahmin">Brahmin</option>
+              </select>
+            </div>
+            
+            <button type="submit" class="btn btn-secondary" style="width: 100%; margin-top: 10px;" id="btn-search">Search Matches</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED MATCHES SECTION -->
+    <section class="section" id="matches">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Profiles</h2>
+          <p>Browse some of our premium, highly compatible profiles who joined recently.</p>
+        </div>
+        
+        <div class="profiles-grid">
+          <!-- Profile Card 1 -->
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <img src="assets/bride1.jpg" alt="Priyanka Reddy">
+              <span class="profile-badge verified">Verified</span>
+            </div>
+            <div class="profile-info">
+              <h3>Priyanka Reddy</h3>
+              <div class="profile-meta">
+                <span>26 Yrs</span>
+                <span>5'4"</span>
+                <span>Telugu</span>
+              </div>
+              <ul class="profile-detail-list">
+                <li><strong>Religion:</strong> <span>Hindu, Reddy</span></li>
+                <li><strong>Education:</strong> <span>M.S. Computer Science</span></li>
+                <li><strong>Profession:</strong> <span>Software Engineer</span></li>
+                <li><strong>Location:</strong> <span>Hyderabad / USA</span></li>
+              </ul>
+              <div class="profile-actions" style="grid-template-columns: 1fr;">
+                <a href="#register" class="btn btn-primary btn-sm" style="text-align: center;" id="btn-connect-1">Connect Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Profile Card 2 -->
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <img src="assets/groom1.jpg" alt="Karthik Chowdary">
+              <span class="profile-badge verified">Verified</span>
+            </div>
+            <div class="profile-info">
+              <h3>Karthik Chowdary</h3>
+              <div class="profile-meta">
+                <span>28 Yrs</span>
+                <span>5'11"</span>
+                <span>Telugu</span>
+              </div>
+              <ul class="profile-detail-list">
+                <li><strong>Religion:</strong> <span>Hindu, Kamma</span></li>
+                <li><strong>Education:</strong> <span>B.Tech IIT Madras</span></li>
+                <li><strong>Profession:</strong> <span>Product Manager</span></li>
+                <li><strong>Location:</strong> <span>Hyderabad, TS</span></li>
+              </ul>
+              <div class="profile-actions" style="grid-template-columns: 1fr;">
+                <a href="#register" class="btn btn-primary btn-sm" style="text-align: center;" id="btn-connect-2">Connect Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Profile Card 3 -->
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <img src="assets/bride2.jpg" alt="Sneha Naidu">
+              <span class="profile-badge">Premium</span>
+            </div>
+            <div class="profile-info">
+              <h3>Sneha Naidu</h3>
+              <div class="profile-meta">
+                <span>25 Yrs</span>
+                <span>5'3"</span>
+                <span>Telugu</span>
+              </div>
+              <ul class="profile-detail-list">
+                <li><strong>Religion:</strong> <span>Hindu, Kapu</span></li>
+                <li><strong>Education:</strong> <span>M.B.B.S, M.D</span></li>
+                <li><strong>Profession:</strong> <span>Pediatrician</span></li>
+                <li><strong>Location:</strong> <span>Visakhapatnam, AP</span></li>
+              </ul>
+              <div class="profile-actions" style="grid-template-columns: 1fr;">
+                <a href="#register" class="btn btn-primary btn-sm" style="text-align: center;" id="btn-connect-3">Connect Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Profile Card 4 -->
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <img src="assets/groom2.jpg" alt="Rajesh Sharma">
+              <span class="profile-badge verified">Verified</span>
+            </div>
+            <div class="profile-info">
+              <h3>Rajesh Sharma</h3>
+              <div class="profile-meta">
+                <span>31 Yrs</span>
+                <span>6'0"</span>
+                <span>Telugu</span>
+              </div>
+              <ul class="profile-detail-list">
+                <li><strong>Religion:</strong> <span>Hindu, Brahmin</span></li>
+                <li><strong>Education:</strong> <span>MBA, IIM Bangalore</span></li>
+                <li><strong>Profession:</strong> <span>Investment Banker</span></li>
+                <li><strong>Location:</strong> <span>Bangalore, KA</span></li>
+              </ul>
+              <div class="profile-actions" style="grid-template-columns: 1fr;">
+                <a href="#register" class="btn btn-primary btn-sm" style="text-align: center;" id="btn-connect-4">Connect Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUCCESS STORIES SECTION -->
+    <section class="section section-bg" id="stories">
+      <div class="container">
+        <div class="section-header">
+          <h2>Success Stories</h2>
+          <p>Read about happy couples who found their perfect matches on Pelli Kaavala.</p>
+        </div>
+        
+        <div class="stories-grid">
+          <!-- Story 1 -->
+          <div class="story-card">
+            <div class="story-img">
+              <img src="assets/couple1.jpg" alt="Sai & Madhavi">
+            </div>
+            <div class="story-content">
+              <h3>Sai & Madhavi</h3>
+              <div class="story-date">Married on Dec 12, 2025</div>
+              <p class="story-quote">"Finding someone who shares the same values was incredibly easy on Pelli Kaavala. We connected instantly, and within 3 months our families met and finalized the wedding. Thank you!"</p>
+            </div>
+          </div>
+
+          <!-- Story 2 -->
+          <div class="story-card">
+            <div class="story-img">
+              <img src="assets/couple1.jpg" alt="Srinivas & Harika" style="transform: scaleX(-1);">
+            </div>
+            <div class="story-content">
+              <h3>Srinivas & Harika</h3>
+              <div class="story-date">Married on Jan 18, 2026</div>
+              <p class="story-quote">"I was looking for a partner with similar family background, and I met Srinivas here. The verified profile gave our family the confidence to connect immediately."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREMIUM PLANS SECTION -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Membership Plans</h2>
+          <p>Select a premium plan to view direct contact details and chat with profiles.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Plan 1 -->
+          <div class="pricing-card">
+            <div class="plan-name">Gold Plan</div>
+            <div class="plan-price">₹3,999 <span>/ 3 Months</span></div>
+            <ul class="plan-features">
+              <li>Send up to 30 Interests</li>
+              <li>View 15 Contact Numbers</li>
+              <li>Direct Chat with Matches</li>
+              <li class="disabled">Horoscope Matching Reports</li>
+            </ul>
+            <a href="#register" class="btn btn-outline-gold" style="margin-top: auto;" id="btn-select-gold">Get Started</a>
+          </div>
+
+          <!-- Plan 2 -->
+          <div class="pricing-card popular">
+            <div class="popular-badge">Popular</div>
+            <div class="plan-name">Diamond Plan</div>
+            <div class="plan-price">₹5,999 <span>/ 6 Months</span></div>
+            <ul class="plan-features">
+              <li>Send Unlimited Interests</li>
+              <li>View 50 Contact Numbers</li>
+              <li>Direct Chat with Matches</li>
+              <li>Horoscope Matching Reports</li>
+            </ul>
+            <a href="#register" class="btn btn-primary" style="margin-top: auto;" id="btn-select-diamond">Get Started</a>
+          </div>
+
+          <!-- Plan 3 -->
+          <div class="pricing-card">
+            <div class="plan-name">Platinum Plan</div>
+            <div class="plan-price">₹9,999 <span>/ 12 Months</span></div>
+            <ul class="plan-features">
+              <li>Send Unlimited Interests</li>
+              <li>View Unlimited Contacts</li>
+              <li>Direct Chat with Matches</li>
+              <li>Horoscope Matching Reports</li>
+            </ul>
+            <a href="#register" class="btn btn-outline-gold" style="margin-top: auto;" id="btn-select-platinum">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRATION FORM SECTION -->
+    <section class="section section-bg" id="register">
+      <div class="container" style="max-width: 600px;">
+        <div class="section-header" style="margin-bottom: 30px;">
+          <h2>Register Free Today</h2>
+          <p>Create your matrimony profile and start discovering matches.</p>
+        </div>
+
+        <div class="register-card" style="padding: 30px;">
+          <form action="#" method="POST" onsubmit="alert('Registration complete! Welcome to Pelli Kaavala.'); return false;" id="register-form">
+            <div class="form-group">
+              <label for="reg-name">Full Name</label>
+              <input type="text" id="reg-name" placeholder="Enter Full Name" class="form-control" required>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="reg-gender">Gender</label>
+                <select id="reg-gender" class="form-control" required>
+                  <option value="female">Bride (Female)</option>
+                  <option value="male">Groom (Male)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="reg-community">Community</label>
+                <select id="reg-community" class="form-control">
+                  <option value="reddy">Reddy</option>
+                  <option value="kamma">Kamma</option>
+                  <option value="kapu">Kapu</option>
+                  <option value="brahmin">Brahmin</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="reg-email">Email Address</label>
+              <input type="email" id="reg-email" placeholder="name@domain.com" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="reg-phone">Phone Number</label>
+              <input type="tel" id="reg-phone" placeholder="Enter 10-digit Phone" class="form-control" required>
+            </div>
+
+            <button type="submit" class="btn btn-secondary" style="width: 100%; margin-top: 15px;" id="btn-submit-reg">Create Free Account ✦</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container" style="text-align: center;">
+      <div class="footer-logo">✦ Pelli<span>Kaavala</span></div>
+      <p style="max-width: 600px; margin: 0 auto 20px auto; color: rgba(253, 251, 247, 0.7);">Pelli Kaavala is a premium matchmaking platform dedicated to South Indian weddings, helping families find trusted matches with dignity, safety, and cultural alignment.</p>
+      <div style="border-top: 1px solid rgba(253, 251, 247, 0.1); padding-top: 20px; font-size: 0.88rem; color: rgba(253, 251, 247, 0.5);">
+        &copy; 2026 Pelli Kaavala Matrimony. All Rights Reserved. Crafted for happy beginnings.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
